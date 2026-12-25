@@ -1,0 +1,27 @@
+# Node.js dependencies
+**/node_modules/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Build outputs
+**/dist/
+**/build/
+**/coverage/
+**/.next/
+**/.expo/
+**/.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Operating system and editor files
+.DS_Store
+.idea/
+.vscode/
